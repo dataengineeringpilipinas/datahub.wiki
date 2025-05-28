@@ -10,4 +10,3 @@
 
 ## Data Source 
 * [Our World in Data](https://ourworldindata.org/country/philippines)
-* [WHO Open Datasets](https://data.who.int/countries/608)
